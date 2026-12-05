@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.cache/
+data/raw/
+data/processed/
+data/processed_full/
+data/splits/
+checkpoints/
+experiments/
+*.sqlite3
+*.part
+
+.streamlit/secrets.toml
+.env
+data/uploads/
+*.sqlite3.pre-agent.bak

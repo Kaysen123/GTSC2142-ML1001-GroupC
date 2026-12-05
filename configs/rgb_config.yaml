@@ -1,0 +1,14 @@
+seed: 42
+top_k: 100
+image_size: 224
+batch_size: 16
+epochs: 8
+workers: 2
+learning_rate: 0.0002
+patience: 5
+mixed_precision: true
+loss_weights: [1.0, 1.0, 1.0, 1.0]
+tuning_epochs: 2
+loss_weight_candidates:
+  - [1.0, 1.0, 1.0, 1.0]
+  - [1.0, 1.5, 1.5, 1.0]
